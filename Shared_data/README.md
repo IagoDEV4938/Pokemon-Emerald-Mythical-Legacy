@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36339024/README.md)
 # Dados compartilhados
 
 Esta pasta receberá dados neutros usados como fonte para os adaptadores GBA e Godot.
